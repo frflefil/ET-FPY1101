@@ -1,6 +1,6 @@
-# =====================================================================
+# ======================================================
 # 1. funciones de validacion y control de entrada
-# =====================================================================
+# =======================================================
 
 def leer_opcion() -> int:
     # inicializacion de variables al principio de la funcion para control de flujo
@@ -72,9 +72,9 @@ def validar_unidades(texto_unidades: str) -> int:
         return 0
 
 
-# =====================================================================
+# ===========================================================
 # 2. funciones operativas del sistema (logica del negocio)
-# =====================================================================
+# ============================================================
 
 def unidades_categoria(diccionario_prendas: dict, diccionario_bodega: dict, nombre_categoria: str):
     # declaracion previa de acumuladores y variables al inicio del bloque operativo
@@ -145,9 +145,9 @@ def eliminar_prenda(diccionario_prendas: dict, diccionario_bodega: dict, codigo_
     return 0
 
 
-# =====================================================================
+# ========================================================
 # 3. programa principal (flujo de ejecucion)
-# =====================================================================
+# =========================================================
 
 def main():
     # inicializacion de los diccionarios base del negocio en el contexto local de main
